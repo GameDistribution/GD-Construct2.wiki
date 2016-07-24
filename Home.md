@@ -1,6 +1,6 @@
 Welcome to the GD-Construct2 wiki!
 
-Download Plugin and extract file to C:\Program Files\Construct 2\exporters\html5\plugins
+**Download Plugin** and extract file to **C:\Program Files\Construct 2\exporters\html5\plugins**
 
 ## Settings
 
