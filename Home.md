@@ -100,7 +100,7 @@ Initiliaze API
 
 Add events for pause and resume game. You have to stop your game and mute all sound & music when you see any Google Ads
 
-**Show Banner**
+**Showing Banner Between Levels**
 
 ![](http://www.gamedistribution.com/images/api/construct2/addplugin6.jpg)
 
