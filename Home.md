@@ -99,3 +99,11 @@ Initiliaze API
 ![](http://www.gamedistribution.com/images/api/construct2/addplugin5.jpg)
 
 Add events for pause and resume game. You have to stop your game and mute all sound & music when you see any Google Ads
+
+**Show Banner**
+
+![](http://www.gamedistribution.com/images/api/construct2/addplugin6.jpg)
+
+**Pauge & Resume Game**
+
+![](http://www.gamedistribution.com/images/api/construct2/addplugin7.jpg)
