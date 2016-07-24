@@ -70,27 +70,32 @@ Download Plugin and extract file to C:\Program Files\Construct 2\exporters\html5
 
 ## How to use & Example
 
-Step 1 -
+**Step 1 -**
+
 ![](http://www.gamedistribution.com/images/api/construct2/addplugin1.jpg)
 
 double click GRAY area
 
-Step 2 -
+**Step 2 -**
+
 ![](http://www.gamedistribution.com/images/api/construct2/addplugin2.jpg)
 
 choose Vooxe Google Ads in Monetisation
 
-Step 3 -
+**Step 3 -**
+
 ![](http://www.gamedistribution.com/images/api/construct2/addplugin3.jpg)
 
 click VooxeGoogleAds and type GameId and UserId 
 
-Step 4 -
+**Step 4 -**
+
 ![](http://www.gamedistribution.com/images/api/construct2/addplugin4.jpg)
 
 Initiliaze API
 
-Step 5 -
+**Step 5 -**
+
 ![](http://www.gamedistribution.com/images/api/construct2/addplugin5.jpg)
 
 Add events for pause and resume game. You have to stop your game and mute all sound & music when you see any Google Ads
