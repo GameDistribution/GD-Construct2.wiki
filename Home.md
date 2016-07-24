@@ -1,0 +1,96 @@
+Welcome to the GD-Construct2 wiki!
+
+Download Plugin and extract file to C:\Program Files\Construct 2\exporters\html5\plugins
+
+## Settings
+
+![](http://www.gamedistribution.com/images/api/construct2/settings.jpg)
+
+	GameId: <Your Game Id, you can find it after create a game to GameDistribution>
+        UserId: <Your UserId>
+    
+
+## Actions
+
+![](http://www.gamedistribution.com/images/api/construct2/actions.jpg)
+
+	/**
+	 * Initiliazes ads system and Loads Vooxe Html5 GdApi that hides the running game and display it when ready.
+	 */		
+	Init API		
+
+	/**
+	 * Shows banner, you can use it between levels
+	 */		
+	Show Banner 		
+
+	/**
+	 * GD Logger sends how many times 'PlayGame' is called. If you invoke 'PlayGame' many times, it increases 
+	 * 'PlayGame' counter and sends this counter value. 
+	 */		
+	Play
+
+	/**
+	 * GD Logger sends how many times 'CustomLog' that is called related to given by _key name. If you invoke 
+	 * 'CustomLog' many times, it increases 'CustomLog' counter and sends this counter value. 
+	 * @param	key		Your custom key it should be maximum 10 chars
+	 */		
+	Custom Log
+
+
+## Conditions & Events
+
+![](http://www.gamedistribution.com/images/api/construct2/conditions.jpg)
+
+	/**
+	 * True if currently showing a banner ad.
+	 */		
+	Is showing banner		
+    
+	/**
+	 * Triggered when Vooxe ads system is ready.
+	 */		
+	On Initiliaze ads		
+
+	/**
+	 * Triggered when an error occured.
+	 */		
+	On Error occurs		
+	
+	/**
+	 * Triggered when an banner closed or not recieved.
+	 */		
+	On Resume game	
+	
+	/**
+	 * Triggered when banner ad is received and ready to show.
+	 */		
+	On Pause game	
+
+
+## How to use & Example
+
+Step 1 -
+![](http://www.gamedistribution.com/images/api/construct2/addplugin1.jpg)
+
+double click GRAY area
+
+Step 2 -
+![](http://www.gamedistribution.com/images/api/construct2/addplugin2.jpg)
+
+choose Vooxe Google Ads in Monetisation
+
+Step 3 -
+![](http://www.gamedistribution.com/images/api/construct2/addplugin3.jpg)
+
+click VooxeGoogleAds and type GameId and UserId 
+
+Step 4 -
+![](http://www.gamedistribution.com/images/api/construct2/addplugin4.jpg)
+
+Initiliaze API
+
+Step 5 -
+![](http://www.gamedistribution.com/images/api/construct2/addplugin5.jpg)
+
+Add events for pause and resume game. You have to stop your game and mute all sound & music when you see any Google Ads
