@@ -7,7 +7,7 @@ Download Plugin and extract file to C:\Program Files\Construct 2\exporters\html5
 ![](http://www.gamedistribution.com/images/api/construct2/settings.jpg)
 
 	GameId: <Your Game Id, you can find it after create a game to GameDistribution>
-        UserId: <Your UserId>
+	UserId: <Your UserId>
     
 
 ## Actions
