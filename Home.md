@@ -1,7 +1,7 @@
 Welcome to the GD-Construct2 wiki!
 
 ## Important
-Currently there is a problem when doing a production build. The minification of the javascript causes some overwriting of variables, which breaks the implementation of the SDK. This will be fixed as soon as possible. Until then, make sure to not minify your javascript when uploading your package to Gamedistribution.com.
+There is a problem with Construct 2 production builds. The minifying/ compiling of the javascript causes some overwriting of variables, which breaks the implementation of the SDK. This will be fixed as soon as possible. Until then, make sure to not minify your javascript when uploading your package to Gamedistribution.com.
 
 ## Download
 **Download Plugin** and extract file to **C:\Program Files\Construct 2\exporters\html5\plugins**
