@@ -9,7 +9,8 @@ Welcome to the GD-Construct2 wiki!
 ## Settings
 ![](http://www.gamedistribution.com/images/api/construct2/settings.jpg)
 
-`GameId: <Your Game Id, you can find it after create a game to GameDistribution>`
+You can find it after creating a game within your Gamedistribution.com control panel.
+`GameId: <Your GameId>`
 `UserId: <Your UserId>`
     
 
