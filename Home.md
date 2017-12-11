@@ -4,7 +4,7 @@ Welcome to the GD-Construct2 wiki!
 11-12-2017 - **It should now be possible to minify and mangle your project. Please let us know if problems persist. Do make sure you download a new version of the SDK.**
 
 ## Download
-**Download Plugin** and extract file to **C:\Program Files\Construct 2\exporters\html5\plugins**
+<a href="https://github.com/GameDistribution/GD-Construct2/archive/master.zip" target="_blank">Download the plugin</a> and extract the file to `C:\Program Files\Construct 2\exporters\html5\plugins`
 
 ## Settings
 ![](http://www.gamedistribution.com/images/api/construct2/settings.jpg)
