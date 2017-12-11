@@ -1,4 +1,4 @@
-Welcome to the GD-Construct2 wiki!
+Welcome to the Gamedistribution.com HTML5 SDK for Construct 2 wiki!
 
 ## Important
 11-12-2017 - **It should now be possible to minify and mangle your project. Please let us know if problems persist. Do make sure you download a new version of the SDK.**
@@ -7,8 +7,8 @@ Welcome to the GD-Construct2 wiki!
 <a href="https://github.com/GameDistribution/GD-Construct2/archive/master.zip" target="_blank">Download the plugin</a> and extract the file to `C:\Program Files\Construct 2\exporters\html5\plugins`
 
 ## Settings
-![](http://www.gamedistribution.com/images/api/construct2/settings.jpg)
 Select the new plugin within Construct 2 and insert your gameId and UserId. You can find these values within your Gamedistribution constrol panel after creating a new game.
+![](http://www.gamedistribution.com/images/api/construct2/settings.jpg)
 
 ## Actions
 ![](http://www.gamedistribution.com/images/api/construct2/actions.jpg)
@@ -20,13 +20,14 @@ Loads the Gamedistribution.com HTML5 SDK. Add this as soon as possible, as it is
 Calls an advertisement, you can call this whenever and as often as you want. Calling this will also invoke the pause game method.			
 
 ### Play (Deprecated)
-GD Logger sends how many times 'PlayGame' is called. If you invoke 'PlayGame' many times, it increases 'PlayGame' counter and sends this counter value. 		
+Sends how many times 'PlayGame' is called. If you invoke 'PlayGame' many times, it increases 'PlayGame' counter and sends this counter value. 		
 
 ### Custom Log (Deprecated)
-GD Logger sends how many times 'CustomLog' that is called related to given by _key name. If you invoke 
+Sends how many times 'CustomLog' that is called related to given by _key name. If you invoke 
 'CustomLog' many times, it increases 'CustomLog' counter and sends this counter value. 	
 
-## Conditions & Events
+## Conditions & events
+
 ![](https://gamedistribution.com/images/api/construct2/conditions.jpg)
 
 	/**
