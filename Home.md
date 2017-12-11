@@ -11,7 +11,6 @@ Welcome to the GD-Construct2 wiki!
 
 You can find it after creating a game within your Gamedistribution.com control panel.
 `GameId: <Your GameId>`
-
 `UserId: <Your UserId>`
     
 
