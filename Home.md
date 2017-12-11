@@ -15,7 +15,7 @@ Welcome to the GD-Construct2 wiki!
 ## Actions
 ![](http://www.gamedistribution.com/images/api/construct2/actions.jpg)
 
-Initiliazes ads system and loads the Gamedistribution HTML5 SDK that hides the running game and display it when ready.		
+> Initiliazes ads system and loads the Gamedistribution HTML5 SDK that hides the running game and display it when ready.		
 `Init SDK`		
 
 Shows an advertisement, you can call this whenever and as often as you want.		
