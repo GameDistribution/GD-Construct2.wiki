@@ -7,43 +7,28 @@ Welcome to the GD-Construct2 wiki!
 **Download Plugin** and extract file to **C:\Program Files\Construct 2\exporters\html5\plugins**
 
 ## Settings
-
 ![](http://www.gamedistribution.com/images/api/construct2/settings.jpg)
-
-	GameId: <Your Game Id, you can find it after create a game to GameDistribution>
-	UserId: <Your UserId>
+`GameId: <Your Game Id, you can find it after create a game to GameDistribution>`
+`UserId: <Your UserId>`
     
 
 ## Actions
-
 ![](http://www.gamedistribution.com/images/api/construct2/actions.jpg)
 
-	/**
-	 * Initiliazes ads system and loads the Gamedistribution HTML5 SDK that hides the running game and display it when ready.
-	 */		
-	Init SDK		
+Initiliazes ads system and loads the Gamedistribution HTML5 SDK that hides the running game and display it when ready.		
+`Init SDK`		
 
-	/**
-	 * Shows an advertisement, you can call this whenever and as often as you want.
-	 */		
-	Show Banner 		
+Shows an advertisement, you can call this whenever and as often as you want.		
+`Show Banner `		
 
-	/**
-	 * GD Logger sends how many times 'PlayGame' is called. If you invoke 'PlayGame' many times, it increases 
-	 * 'PlayGame' counter and sends this counter value. 
-	 */		
-	-Play- Deprecated.
+GD Logger sends how many times 'PlayGame' is called. If you invoke 'PlayGame' many times, it increases 'PlayGame' counter and sends this counter value. 		
+`-Play- _**Deprecated**_.`
 
-	/**
-	 * GD Logger sends how many times 'CustomLog' that is called related to given by _key name. If you invoke 
-	 * 'CustomLog' many times, it increases 'CustomLog' counter and sends this counter value. 
-	 * @param	key		Your custom key it should be maximum 10 chars
-	 */		
-	-Custom Log- Deprecated.
-
+GD Logger sends how many times 'CustomLog' that is called related to given by _key name. If you invoke 
+'CustomLog' many times, it increases 'CustomLog' counter and sends this counter value. 	
+`-Custom Log- Deprecated.`
 
 ## Conditions & Events
-
 ![](https://gamedistribution.com/images/api/construct2/conditions.jpg)
 
 	/**
