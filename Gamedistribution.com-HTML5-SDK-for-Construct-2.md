@@ -52,26 +52,32 @@ Called when an advertisement is received and ready to show.
 
 ### Step 1
 Double click the GRAY area.
+
 ![](http://www.gamedistribution.com/images/api/construct2/addplugin1.jpg)
 
 ### Step 2
 Choose Vooxe Google Ads in Monetisation.
+
 ![](http://www.gamedistribution.com/images/api/construct2/addplugin2.jpg)
 
 ### Step 3
 Click VooxeGoogleAds and insert your GameId and UserId .
+
 ![](http://www.gamedistribution.com/images/api/construct2/addplugin3.jpg)
 
 ### Step 4
 Init SDK.
+
 ![](http://www.gamedistribution.com/images/api/construct2/addplugin4.jpg)
 
 ### Step 5
 Add events for pause and resume game. You have to stop your game and mute all sound & music when you see an advertisement.
+
 ![](http://www.gamedistribution.com/images/api/construct2/addplugin5.jpg)
 
 ### Showing an advertisement
 You can call this whenever and as often as you want. We will make sure to reject any premature calls.
+
 ![](http://www.gamedistribution.com/images/api/construct2/addplugin6.jpg)
 
 ### Pause & resume game
