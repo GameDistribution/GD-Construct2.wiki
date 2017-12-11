@@ -8,27 +8,23 @@ Welcome to the GD-Construct2 wiki!
 
 ## Settings
 ![](http://www.gamedistribution.com/images/api/construct2/settings.jpg)
-
-You can find it after creating a game within your Gamedistribution.com control panel.
-`GameId: <Your GameId>`
-`UserId: <Your UserId>`
-    
+Select the new plugin within Construct 2 and insert your gameId and UserId. You can find these values within your Gamedistribution constrol panel after creating a new game.
 
 ## Actions
 ![](http://www.gamedistribution.com/images/api/construct2/actions.jpg)
 
-> Initiliazes ads system and loads the Gamedistribution HTML5 SDK that hides the running game and display it when ready.		
-`Init SDK`		
+### Init SDK
+Loads the Gamedistribution.com HTML5 SDK. Add this as soon as possible, as it is mandatory for calling any advertisements.				
 
-Shows an advertisement, you can call this whenever and as often as you want.		
-`Show Banner `		
+### Show Banner
+Calls an advertisement, you can call this whenever and as often as you want. Calling this will also invoke the pause game method.			
 
+### Play (Deprecated)
 GD Logger sends how many times 'PlayGame' is called. If you invoke 'PlayGame' many times, it increases 'PlayGame' counter and sends this counter value. 		
-`-Play- _**Deprecated**_.`
 
+### Custom Log (Deprecated)
 GD Logger sends how many times 'CustomLog' that is called related to given by _key name. If you invoke 
 'CustomLog' many times, it increases 'CustomLog' counter and sends this counter value. 	
-`-Custom Log- Deprecated.`
 
 ## Conditions & Events
 ![](https://gamedistribution.com/images/api/construct2/conditions.jpg)
