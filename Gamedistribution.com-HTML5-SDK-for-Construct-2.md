@@ -18,7 +18,7 @@ Select the new plugin within Construct 2 and insert your gameId and UserId. You 
 ![](http://www.gamedistribution.com/images/api/construct2/actions.jpg)
 
 ### Init SDK
-Loads the Gamedistribution.com HTML5 SDK. Add this as soon as possible, as it is mandatory for calling any advertisements.				
+Loads the Gamedistribution.com HTML5 SDK. Add this as soon as possible, as it is mandatory for calling any advertisements. **Only do this once!**			
 
 ### Show Banner
 Calls an advertisement, you can call this whenever and as often as you want. Calling this will also invoke the pause game method.			
