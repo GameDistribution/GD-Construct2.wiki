@@ -14,12 +14,12 @@ Select the new plugin within Construct 2 and insert your gameId and UserId.
 
 ![](https://i.imgur.com/Mi3yOWB.png)
 
-You can find these values within your Gamedistribution constrol panel after creating a new game.
+You can find these values within your Gamedistribution control panel after creating a new game.
 
-![](https://i.imgur.com/WMXeUzf.png)
+![](https://i.imgur.com/WMXeUzf.png?2)
 
 ## Actions
-![](http://www.gamedistribution.com/images/api/construct2/actions.jpg)
+
 
 ### Init SDK
 Loads the Gamedistribution.com HTML5 SDK. Add this as soon as possible, as it is mandatory for calling any advertisements. **Only do this once!**			
@@ -35,7 +35,7 @@ Sends how many times 'CustomLog' that is called related to given by _key name. I
 'CustomLog' many times, it increases 'CustomLog' counter and sends this counter value. 	
 
 ## Conditions & events
-![](https://gamedistribution.com/images/api/construct2/conditions.jpg)
+![](https://i.imgur.com/aOu0dul.png)
 
 ### Is showing banner ad
 True if currently showing an advertisement.
