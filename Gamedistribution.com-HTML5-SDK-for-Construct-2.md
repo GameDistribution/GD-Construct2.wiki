@@ -10,9 +10,13 @@ Feel free to request for help by sending an email to our customer support at <a 
 <a href="https://github.com/GameDistribution/GD-Construct2/archive/master.zip" target="_blank">Download the plugin</a> and extract the file to `C:\Program Files\Construct 2\exporters\html5\plugins`
 
 ## Settings
-Select the new plugin within Construct 2 and insert your gameId and UserId. You can find these values within your Gamedistribution constrol panel after creating a new game.
+Select the new plugin within Construct 2 and insert your gameId and UserId.
 
-![](http://www.gamedistribution.com/images/api/construct2/settings.jpg)
+![](https://i.imgur.com/Mi3yOWB.png)
+
+You can find these values within your Gamedistribution constrol panel after creating a new game.
+
+![](https://i.imgur.com/WMXeUzf.png)
 
 ## Actions
 ![](http://www.gamedistribution.com/images/api/construct2/actions.jpg)
