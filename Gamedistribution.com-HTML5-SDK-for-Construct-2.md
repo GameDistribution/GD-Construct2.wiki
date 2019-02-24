@@ -19,7 +19,7 @@ You can find these values within your Gamedistribution control panel after creat
 ![](https://i.imgur.com/WMXeUzf.png?2)
 
 ## Actions
-
+![](https://i.imgur.com/bNp6AvZ.png)
 
 ### Init SDK
 Loads the Gamedistribution.com HTML5 SDK. Add this as soon as possible, as it is mandatory for calling any advertisements. **Only do this once!**			
@@ -57,22 +57,19 @@ Called when an advertisement is received and ready to show.
 ### Step 1
 Double click the GRAY area.
 
-![](http://www.gamedistribution.com/images/api/construct2/addplugin1.jpg)
+![](https://i.imgur.com/p1Jhefr.png)
 
 ### Step 2
-Choose Vooxe Google Ads in Monetisation.
+Choose VooxeGoogleAds in Monetisation.
 
-![](http://www.gamedistribution.com/images/api/construct2/addplugin2.jpg)
+![](https://i.imgur.com/Mi3yOWB.png)
 
 ### Step 3
 Click VooxeGoogleAds and insert your GameId and UserId .
 
-![](http://www.gamedistribution.com/images/api/construct2/addplugin3.jpg)
-
 ### Step 4
 Init SDK.
-
-![](http://www.gamedistribution.com/images/api/construct2/addplugin4.jpg)
+![](https://i.imgur.com/mfZb5mY.png)
 
 ### Step 5
 Add events for pause and resume game. You have to stop your game and mute all sound & music when you see an advertisement.
@@ -82,7 +79,7 @@ Add events for pause and resume game. You have to stop your game and mute all so
 ### Showing an advertisement
 You can call this whenever and as often as you want. We will make sure to reject any premature calls.
 
-![](http://www.gamedistribution.com/images/api/construct2/addplugin6.jpg)
+![](https://i.imgur.com/EGJdchZ.png)
 
 ### Pause & resume game
 ![](http://www.gamedistribution.com/images/api/construct2/addplugin7.jpg)
