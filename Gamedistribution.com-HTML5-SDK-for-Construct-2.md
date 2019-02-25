@@ -18,7 +18,7 @@ Select the new plugin within Construct 2 by right-clicking on Object Types and i
 
 You can find these values within your Gamedistribution control panel after creating a new game.
 
-![](https://i.imgur.com/wYAMvqF.png)
+![](https://i.imgur.com/Zvkkaek.png)
 
 ## Actions
 ![](https://i.imgur.com/txbRw7u.png)
