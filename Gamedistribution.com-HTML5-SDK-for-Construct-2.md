@@ -1,6 +1,6 @@
-Welcome to the Gamedistribution.com HTML5 SDK for Construct 2 wiki!
+![](https://i.imgur.com/5CrCE2z.png)
 
-![](https://i.imgur.com/be1kHFC.png)
+Welcome to the Gamedistribution.com HTML5 SDK for Construct 2 wiki!
 
 ## Important
 11-12-2017 - **It should now be possible to minify and mangle your project. Please let us know if problems persist. Do make sure you download a new version of the SDK.**
