@@ -39,20 +39,15 @@ Sends how many times 'CustomLog' that is called related to given by _key name. I
 ## Conditions & events
 ![](https://i.imgur.com/pSdDgzt.png)
 
-### Is showing banner ad
-True if currently showing an advertisement.
+                                                        
+|                      |                                                             |
+|----------------------|-------------------------------------------------------------|
+| **On SDK loaded**    | Called when the SDK is ready.                               |
+| **On Error occurs**  | Called when an error has occured.                           |
+| **On Resume game**   | Called when an advertisement is closed or not received.     |
+| **On Pause game**    | Called when an advertisement is received and ready to show. |
+| **Is Showing Banner Ad** | True if currently showing an advertisement.                 |
 
-### On SDK loaded
-Called when the SDK is ready.
-
-### On Error occurs
-Called when an error has occured.
-
-### On Resume game
-Called when an advertisement is closed or not received.
-
-### On Pause game
-Called when an advertisement is received and ready to show.
 
 ## How to use & example
 
