@@ -2,6 +2,8 @@
 
 Welcome to the Gamedistribution.com HTML5 SDK for Construct 2 wiki!
 
+**Jump to: <a href="#template"> Template Game </a> (with existing SDK Initialization)**
+
 ## Important
 11-12-2017 - **It should now be possible to minify and mangle your project. Please let us know if problems persist. Do make sure you download a new version of the SDK.**
 
@@ -86,6 +88,17 @@ You can now call the 'Show Banner' action - whenever and as often as you want. W
 ### Pause/Resume
 
 Add events for pause and resume game. You have to stop your game and mute all sound & music when you see an advertisement.
+
+## Template Game
+
+Download a template game with SDK Initialization.
+
+
+
+1. Load the .capx file in Construct 2.
+2. In the menu bar, click 'Run layout'.
+3. Open the gdsdk console by typing gdsdk.openConsole() in your browser console.
+4. Press showBanner in the interface.
 
 
 
