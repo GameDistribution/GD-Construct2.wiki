@@ -1,4 +1,4 @@
-![](https://i.imgur.com/5CrCE2z.png)
+![](https://static.gamedistribution.com/wiki/5CrCE2z.png)
 
 Welcome to the Gamedistribution.com HTML5 SDK for Construct 2 wiki!
 
@@ -16,14 +16,14 @@ Feel free to request for help by sending an email to our customer support at <a 
 ## Settings
 Select the new plugin within Construct 2 by right-clicking on Object Types and insert your gameId in the properties tab.
 
-![](https://i.imgur.com/GwpZORB.png)
+![](https://static.gamedistribution.com/wiki/GwpZORB.png)
 
 You can find these values within your Gamedistribution control panel after creating a new game.
 
-![](https://i.imgur.com/Zvkkaek.png)
+![](https://static.gamedistribution.com/wiki/Zvkkaek.png)
 
 ## Actions
-![](https://i.imgur.com/txbRw7u.png)
+![](https://static.gamedistribution.com/wiki/txbRw7u.png)
 
 ### Init SDK
 Loads the Gamedistribution.com HTML5 SDK. Add this as soon as possible, as it is mandatory for calling any advertisements. **Only do this once!**			
@@ -39,7 +39,7 @@ Sends how many times 'CustomLog' that is called related to given by _key name. I
 'CustomLog' many times, it increases 'CustomLog' counter and sends this counter value. 	
 
 ## Conditions & events
-![](https://i.imgur.com/pSdDgzt.png)
+![](https://static.gamedistribution.com/wiki/pSdDgzt.png)
 
                                                         
 |                      |                                                             |
@@ -56,17 +56,17 @@ Sends how many times 'CustomLog' that is called related to given by _key name. I
 ### Step 1
 Right-click `Object types` in the 'Projects' tab, select `Insert New Object` and select `VooxeGoogleAds` in the 'Monetization' category.
 
-![](https://i.imgur.com/3YshdZl.png)
+![](https://static.gamedistribution.com/wiki/3YshdZl.png)
 
 ### Step 2
 Click _VooxeGoogleAds_ and insert your GameId in the 'Properties' tab (left, under **GD Account**).
 
-![](https://i.imgur.com/CCC4BRo.png)
+![](https://static.gamedistribution.com/wiki/CCC4BRo.png)
 
 ### Step 3
 Double click the GRAY area to create an event to be tied with an advertisement request. You can also tie the following steps to an existing event in your game flow. 
 
-![](https://i.imgur.com/JglqYIe.png)
+![](https://static.gamedistribution.com/wiki/JglqYIe.png)
 
 
 
@@ -74,22 +74,17 @@ Double click the GRAY area to create an event to be tied with an advertisement r
 
 Choose 'Init SDK' as an action to tie to an event in your game flow.
 
-![](https://i.imgur.com/txbRw7u.png)
+![](https://static.gamedistribution.com/wiki/txbRw7u.png)
 
 ### Step 5 - **Show an advertisement**
 You can now call the 'Show Banner' action - whenever and as often as you want. We will make sure to reject any premature calls.
 
-![](https://i.imgur.com/hVgM4K7.png)
+![](https://static.gamedistribution.com/wiki/hVgM4K7.png)
 
 ### Final Result
 
-![](https://i.imgur.com/QxbQPfm.png)
+![](https://static.gamedistribution.com/wiki/QxbQPfm.png)
 
 ### Pause/Resume
 
 Add events for pause and resume game. You have to stop your game and mute all sound & music when you see an advertisement.
-
-
-
-
-
