@@ -16,20 +16,24 @@ Feel free to request for help by sending an email to our customer support at <a 
 ## Settings
 Select the new plugin within Construct 2 by right-clicking on Object Types and insert your gameId in the properties tab.
 
-![](https://static.gamedistribution.com/wiki/GwpZORB.png)
+<img src="https://static.gamedistribution.com/wiki/game-id-construct-2.png" width="70%">
 
 You can find these values within your Gamedistribution control panel after creating a new game.
 
-![](https://static.gamedistribution.com/wiki/Zvkkaek.png)
+<img src="https://static.gamedistribution.com/wiki/Zvkkaek.png" width="70%">
+
 
 ## Actions
-![](https://static.gamedistribution.com/wiki/txbRw7u.png)
+<img src="https://static.gamedistribution.com/wiki/actions-construct-2.png" width="70%">
 
 ### Init SDK
 Loads the Gamedistribution.com HTML5 SDK. Add this as soon as possible, as it is mandatory for calling any advertisements. **Only do this once!**			
 
-### Show Banner
-Calls an advertisement, you can call this whenever and as often as you want. Calling this will also invoke the pause game method.			
+### Show Ad
+Calls an advertisement, you can call this whenever and as often as you want. Calling this will also invoke the pause game method.	
+
+### Show Rewarded Ad
+Calls a rewarded advertisement so that your user can watch the ad and gain some rewards in advance.		
 
 ### Play (Deprecated)
 Sends how many times 'PlayGame' is called. If you invoke 'PlayGame' many times, it increases 'PlayGame' counter and sends this counter value. 		
@@ -39,13 +43,15 @@ Sends how many times 'CustomLog' that is called related to given by _key name. I
 'CustomLog' many times, it increases 'CustomLog' counter and sends this counter value. 	
 
 ## Conditions & events
-![](https://static.gamedistribution.com/wiki/pSdDgzt.png)
+<img src="https://static.gamedistribution.com/wiki/events-construct-2.png" width="70%">
+
 
                                                         
 |                      |                                                             |
 |----------------------|-------------------------------------------------------------|
 | **On SDK loaded**    | Called when the SDK is ready.                               |
 | **On Error occurs**  | Called when an error has occured.                           |
+| **On Rewarded Ad preloaded**  | Called when a rewarded ad is preloaded.                           |
 | **On Resume game**   | Called when an advertisement is closed or not received.     |
 | **On Pause game**    | Called when an advertisement is received and ready to show. |
 | **Is Showing Banner Ad** | True if currently showing an advertisement.                 |
@@ -54,19 +60,21 @@ Sends how many times 'CustomLog' that is called related to given by _key name. I
 ## How to use & example
 
 ### Step 1
-Right-click `Object types` in the 'Projects' tab, select `Insert New Object` and select `VooxeGoogleAds` in the 'Monetization' category.
+Right-click `Object types` in the 'Projects' tab, select `Insert New Object` and select `GamedistributionAds` in the 'Monetization' category.
 
-![](https://static.gamedistribution.com/wiki/3YshdZl.png)
+<img src="https://static.gamedistribution.com/wiki/insert-gd-construct-2.png" width="70%">
+
 
 ### Step 2
-Click _VooxeGoogleAds_ and insert your GameId in the 'Properties' tab (left, under **GD Account**).
+Click _GamedistributionAds_ and insert your GameId in the 'Properties' tab (left, under **GD Account**).
 
-![](https://static.gamedistribution.com/wiki/CCC4BRo.png)
+<img src="https://static.gamedistribution.com/wiki/game-id-construct-2.png" width="70%">
 
 ### Step 3
 Double click the GRAY area to create an event to be tied with an advertisement request. You can also tie the following steps to an existing event in your game flow. 
 
-![](https://static.gamedistribution.com/wiki/JglqYIe.png)
+<img src="https://static.gamedistribution.com/wiki/JglqYIe.png" width="70%">
+
 
 
 
@@ -74,17 +82,52 @@ Double click the GRAY area to create an event to be tied with an advertisement r
 
 Choose 'Init SDK' as an action to tie to an event in your game flow.
 
-![](https://static.gamedistribution.com/wiki/txbRw7u.png)
+<img src="https://static.gamedistribution.com/wiki/events-construct-2.png" width="70%">
 
 ### Step 5 - **Show an advertisement**
-You can now call the 'Show Banner' action - whenever and as often as you want. We will make sure to reject any premature calls.
+You can now call the 'Show Ad' action - whenever and as often as you want. We will make sure to reject any premature calls.
 
-![](https://static.gamedistribution.com/wiki/hVgM4K7.png)
+<img src="https://static.gamedistribution.com/wiki/show-ad-construct-2.png" width="70%">
 
-### Final Result
 
-![](https://static.gamedistribution.com/wiki/QxbQPfm.png)
 
 ### Pause/Resume
 
 Add events for pause and resume game. You have to stop your game and mute all sound & music when you see an advertisement.
+
+## Rewarded ads :boom: :new:
+Users can watch an in-game video and receive rewards (like in-game currency, premium content, extra lives and credits, etc) in return. For detailed explanations: [Rewarded Ads are here!](https://blog.gamedistribution.com/rewarded-ads-are-here/)
+
+Recommended way of using rewarded ads is preloading the ad first and show it when your user wants to get a reward. Our SDK provides an event (`On rewarded ad preloaded`) for this purpose.
+
+To preload a rewarded ad is also very easy! Just use our `Preload a rewarded ad` action.
+
+<img src="https://static.gamedistribution.com/wiki/preload-rewarded-construct-2.png" width="70%">
+
+To show the rewarded ad, simply use the `Show rewarded ad`.
+
+<img src="https://static.gamedistribution.com/wiki/show-rewarded-construct-2.png" width="70%">
+
+
+## Best Practice for Rewarded Ads
+
+You can use multiple ad slots for rewarded ads and give your players multiple way of gathering rewards. Samples below is very nice way of implementing this feature.
+
+`Let them watch an ad to increase their attacks!` <br>
+<img src="https://static.gamedistribution.com/wiki/rewarded-usage-1.png" width="70%">
+<br>
+
+`No coin no pain? Oh, it is not. Let them gain some free coins.` <br>
+<img src="https://static.gamedistribution.com/wiki/rewarded-usage-2.png" width="70%">
+<br>
+
+`Who doesn't want a second chance?` <br>
+<img src="https://static.gamedistribution.com/wiki/rewarded-usage-3.png" width="70%">
+<br>
+
+`Your players can take their chances to gain some buffs!` <br>
+<img src="https://static.gamedistribution.com/wiki/rewarded-usage-4.png" width="70%">
+<br>
+
+`You can give away some daily gifts to your players.` <br>
+<img src="https://static.gamedistribution.com/wiki/rewarded-usage-5.png" width="70%">
