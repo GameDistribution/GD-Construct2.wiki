@@ -108,6 +108,11 @@ To show the rewarded ad, simply use the `Show rewarded ad`.
 
 <img src="https://static.gamedistribution.com/wiki/show-rewarded-construct-2.png" width="70%">
 
+**IMPORTANT:** 
+DO NOT FORGET TO CHECK REWARDED ADS FLAG on https://developer.gamedistribution.com for your game. Otherwise, your game is unable to request rewarded ads.
+
+<img src="https://static.gamedistribution.com/wiki/rewarded-ads-flag.png" width="70%">
+
 
 ## Best Practice for Rewarded Ads
 
