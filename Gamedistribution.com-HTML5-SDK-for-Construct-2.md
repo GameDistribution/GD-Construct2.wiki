@@ -4,6 +4,9 @@ Welcome to the Gamedistribution.com HTML5 SDK for Construct 2 wiki!
 
 * **Jump to: <a href="https://github.com/GameDistribution/GD-Construct2/tree/master/example" target="_blank"> Template Game </a> (with existing SDK Initialization)**
 
+## Warning
+**We do not recommend using construct 2. It has been decided not to bring updates to Construct 2 anymore as it has aged and has a more recent version. Developers using Construct 2 will have a hard time getting support.**
+
 ## Important
 11-12-2017 - **It should now be possible to minify and mangle your project. Please let us know if problems persist. Do make sure you download a new version of the SDK.**
 
