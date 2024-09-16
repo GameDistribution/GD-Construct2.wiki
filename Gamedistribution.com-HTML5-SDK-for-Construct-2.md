@@ -115,7 +115,7 @@ You can now call the 'Show Ad' action - whenever and as often as you want. We wi
 Add events for pause and resume game. You have to stop your game and mute all sound & music when you see an advertisement.
 
 ## Rewarded ads :boom: :new:
-Users can watch an in-game video and receive rewards (like in-game currency, premium content, extra lives and credits, etc) in return. For detailed explanations: [Rewarded Ads are here!](https://static.gamedistribution.com/rewarded-ads-are-here/)
+Users can watch an in-game video and receive rewards (like in-game currency, premium content, extra lives and credits, etc) in return. For detailed explanations: [Rewarded Ads are here!](https://github.com/GameDistribution/GD-HTML5/wiki/Rewarded-Ads)
 
 Recommended way of using rewarded ads is preloading the ad first and show it when your user wants to get a reward. Our SDK provides an event (`On rewarded ad preloaded`) for this purpose.
 
