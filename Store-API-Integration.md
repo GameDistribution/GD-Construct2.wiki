@@ -40,6 +40,6 @@ More actions are available in the full documentation (see link below).
 
 ## 📚 Full Store API Docs
 
-➡️ [View the full HTML5 SDK Store API Documentation](https://github.com/gamedistribution/gd-html5/wiki/Store-API-Usage)
+➡️ [View the full HTML5 SDK Store API Documentation](https://github.com/GameDistribution/GD-HTML5/wiki/Store-API-Integration)
 
 ---
